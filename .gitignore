@@ -1,0 +1,17 @@
+db/
+docs/apple-notes/
+docs/.apple-notes-*
+docs/.apple-notes-backup-*
+.db-staging-*
+.db-backup-*
+.worktrees/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/

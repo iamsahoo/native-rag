@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "native-rag"
+version = "0.3.0"
+description = "Ask questions over local documents and Apple Notes, fully on your Mac."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "iamsahoo" }]
+dependencies = [
+    "numpy>=1.26",
+    "pypdf>=4.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/iamsahoo/native-rag"
+Repository = "https://github.com/iamsahoo/native-rag"
+
+[project.scripts]
+native-rag = "native_rag.cli:run"
+
+[tool.setuptools.packages.find]
+where = ["src"]
